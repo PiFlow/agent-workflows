@@ -1,77 +1,22 @@
 # PiFlow Agent Workflows
 
-Reusable, project-agnostic workflows for the **Sol ↔ Luna PR lifecycle**.
+Reusable, project-agnostic independent development governance and coordination.
 
-## Components
+## SOL-LOOP 2.0
+[Stable entry](workflows/sol-pr-loop/SOL_WORKFLOW.md) · [ChatGPT setup](workflows/sol-pr-loop/PROJECT_TRIGGER.md) · [Core](workflows/sol-pr-loop/CORE.md) · [Review](workflows/sol-pr-loop/REVIEW.md) · [Monitoring](workflows/sol-pr-loop/WATCHER.md) · [First Mate adapter](workflows/sol-pr-loop/adapters/FIRSTMATE.md) · [Validation](workflows/sol-pr-loop/VALIDATION.md)
 
-- `skills/luna-pr-loop/SKILL.md` — Codex Luna Manager skill.
-- `workflows/sol-pr-loop/SOL_WORKFLOW.md` — ChatGPT GPT-5.6 Sol architect/reviewer workflow.
+Sol is the independent architecture/review role; First Mate owns native execution. The founder owns scope and operational authority. Project-specific rules stay in target repositories. One designated coordination issue and one authorized watcher per active First Mate project; each task retains its own authorization and exact-HEAD review gates. GitHub comments alone do not wake local agents.
 
-Project-specific rules stay in each target repository (`AGENTS.md`, ADRs, policies, task issues, tests and CI). This repository contains only reusable lifecycle machinery.
+Use `SOL-LOOP PiFlow/ausplant` or `SOL-LOOP RESUME PiFlow/afterbell-teacher-support`. Optional modes: REVIEW (PR number), STATUS, PLAN, AUDIT, SHIP. See stable entry for read-only boundaries and module loading.
 
-## Luna Manager
+## Legacy Luna
+[Legacy adapter](workflows/sol-pr-loop/adapters/LUNA.md), [verbatim v1 workflow](workflows/sol-pr-loop/legacy/SOL_WORKFLOW_V1.md) and unchanged [Luna Manager skill](skills/luna-pr-loop/SKILL.md). Only use for explicitly chosen or already authorized Luna lifecycles; never silently migrate existing work.
 
-Install:
-
+Install legacy skill:
 ```bash
 mkdir -p ~/.codex/skills/luna-pr-loop
-curl -fsSL \
-  https://raw.githubusercontent.com/PiFlow/agent-workflows/main/skills/luna-pr-loop/SKILL.md \
-  -o ~/.codex/skills/luna-pr-loop/SKILL.md
+curl -fsSL https://raw.githubusercontent.com/PiFlow/agent-workflows/main/skills/luna-pr-loop/SKILL.md -o ~/.codex/skills/luna-pr-loop/SKILL.md
 ```
+Invoke in Codex with `$luna-pr-loop issue #123` or `$luna-pr-loop`.
 
-Start a new Codex chat and invoke:
-
-```text
-$luna-pr-loop
-```
-
-or:
-
-```text
-$luna-pr-loop issue #123
-```
-
-## Sol workflow
-
-For a ChatGPT Project, add this one-time Project instruction:
-
-```text
-When I write `SOL-LOOP <owner/repo>`, load and follow `https://raw.githubusercontent.com/PiFlow/agent-workflows/main/workflows/sol-pr-loop/SOL_WORKFLOW.md`, using `<owner/repo>` as the target repository. Repository evidence and the target repository's own governance outrank the reusable workflow.
-```
-
-Then a fresh Sol chat can start with only:
-
-```text
-SOL-LOOP PiFlow/aweform
-```
-
-or:
-
-```text
-SOL-LOOP PiFlow/ausplant
-```
-
-## Lifecycle
-
-1. Sol reconstructs the exact repository state.
-2. Sol and the user agree the next bounded task.
-3. Sol creates a durable GitHub issue containing `LUNA_MANAGER_AUTHORIZATION`.
-4. Sol starts the hourly ChatGPT PR-review watcher.
-5. Luna Manager discovers the issue with `$luna-pr-loop`.
-6. Fresh Luna workers implement/correct and post `[LUNA-HANDOFF]`.
-7. Sol independently reviews each genuinely new exact HEAD and posts `[SOL-HANDOFF]` or `[SOL-PASS]`.
-8. Additional independent review is obtained when repository governance requires it.
-9. Merge occurs only after all required gates and explicit user authorization.
-10. The watcher is disabled and no successor task is implied.
-
-## Authority order
-
-1. Explicit current user instruction.
-2. Target repository governance and accepted durable records.
-3. Task-specific GitHub authorization issue.
-4. Exact GitHub PR / commit / CI / review state.
-5. Reusable workflow defaults.
-6. Conversational summaries.
-
-The reusable workflows never silently weaken stricter target-repository governance.
+[Changelog](CHANGELOG.md)

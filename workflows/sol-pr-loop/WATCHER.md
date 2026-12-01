@@ -1,0 +1,17 @@
+# Project monitoring — ChatGPT watcher
+
+Default for First Mate: one hourly project-scoped watcher (condition-watch if supported). Create/update only on explicit owner authorization or established applicable standing monitoring authority; first inspect existing tasks via available automation tools. Reuse a matching watcher, preserve schedule/enable state, scope, specific gates, historical pointers and any explicit restrictions. Never duplicate a project watcher. If inventory/access cannot establish uniqueness, report blocker rather than create another. Do not change active watchers merely because the workflow was updated.
+Legacy Luna uses its existing task-scoped watcher under the legacy adapter; do not run both watchers over the same lifecycle.
+
+## Prompt contract
+Include exact target repo, authoritative coordination issue URL, workflow entry URL and revision policy (resolve approved entry and modules at one revision each run), existing project constraints, task/PR scope and durable authority, exact HEAD checks, dedup rules, escalation policy and prohibitions. Existing task-specific limits remain binding. If coordination issue migrated, verify explicit successor and update routing only within authority; ambiguous pointer -> HOLD. Existing watchers may be migrated in place after v2 is approved/published and checked against the current prompt, never by replacing stricter specifics with generic prose.
+Suggested prompt:
+```text
+Act as the independent Sol project watcher for <owner/repo>. Use <active coordination issue URL> as the sole live coordination channel and <approved SOL_WORKFLOW URL> with its matching-revision modules. Preserve <repository-specific gates, authorized task/PR scope and limits>. Reconstruct live GitHub evidence; do not treat snapshots as current.
+On each run identify substantive new review requests and independently review genuinely new published exact HEADs with valid handoffs and required evidence; reconsider a HOLD only on material new evidence. Recheck HEAD immediately before posting. Link concise SHA-specific verdict to the PR and coordination issue when appropriate; deduplicate by repo/PR/HEAD/reviewer/evidence. Surface only new findings, real blockers or owner decisions. If nothing meaningful changed, do not post a heartbeat or repeat a verdict.
+Never dispatch a worker, start a successor, grant scope, merge, deploy, migrate, activate, invite, publish secrets or assume GitHub comments awaken a Mac-local agent. Report critical tool/evidence gaps honestly. Follow all stricter project governance.
+```
+
+## Run and stop
+Reconcile current task and coordination records; inspect only relevant new material and exact PR source/checks; avoid full historical transcript rereads. Read current state before every write; same-HEAD PASS/CHANGES_REQUIRED normally not repeated, same-HEAD HOLD may be revisited when required evidence arrives. Check existing comment/review immediately before posting; if concurrent work cannot be ruled out, prefer reporting rather than duplicate write.
+Report material blockers once with links, not routine no-change messages. Do not claim local execution or receipt. No writes except authorized review/coordination comments. No merge even when owner grant exists. Mark review complete per task; keep project watcher during other active work; pause when dormant/owner requests, only with appropriate authority. Do not repurpose watcher to another project. If automation access unavailable, give a manual review path and state monitoring is not established.
