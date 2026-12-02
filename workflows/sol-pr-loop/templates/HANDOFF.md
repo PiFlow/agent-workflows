@@ -1,6 +1,6 @@
 # Message templates
 
-Use concise links to authoritative evidence. Full review lives on PR; channel gets summary/link. Fields may be marked NONE/UNKNOWN with explanation, never fabricated.
+Use concise links to authoritative evidence. In adopted PR-centric routing, full handoff, independent QA, correction and review live on the task PR; pre-PR messages stay in task issue, release-only work in operational issue. Existing repository-specific posting restrictions take precedence. Dashboard gets a link only for material status/routing; never copy an actionable marker into a second channel. Fields may be marked NONE/UNKNOWN with explanation, never fabricated.
 
 ## Manager → external Sol
 ```text
@@ -45,6 +45,6 @@ Remaining gates:
 Requested action:
 ```
 
-On a First Mate-managed PR, use [SOL-PASS] for PASS or [SOL-HANDOFF] for CHANGES_REQUIRED/HOLD, retaining existing project parser fields (including "Reviewed HEAD" or "Exact reviewed HEAD" where required). Include reviewer role (external ChatGPT Sol), actual model if known, verdict, full SHA, substantive rationale, residual cautions, remaining gates. No merge grant. Re-fetch HEAD immediately before posting. Never post a second verdict merely to mirror an identical channel summary; link the PR verdict instead.
+At the agreed authoritative review location for a First Mate-managed PR (PR conversation comment in adopted PR-centric routing unless the cutover explicitly verifies and selects another surface), use [SOL-PASS] for PASS or [SOL-HANDOFF] for CHANGES_REQUIRED/HOLD, retaining existing project parser fields (including "Reviewed HEAD" or "Exact reviewed HEAD" where required). Include reviewer role (external ChatGPT Sol), actual model if known, verdict, full SHA, substantive rationale, residual cautions, remaining gates. No merge grant. Re-fetch HEAD immediately before posting. Never post a second verdict merely to mirror an identical channel summary; link the PR verdict instead.
 
 For Luna, use [SOL-PASS] for PASS, [SOL-HANDOFF] only for CHANGES_REQUIRED with authorized actionable corrections, and [SOL-HOLD] for missing evidence/authority (no dispatch marker or correction text). See the Luna adapter. For owner-managed PRs, use the applicable repository review protocol; explicit owner request at exact HEAD may substitute for a manager handoff only outside a manager lifecycle.

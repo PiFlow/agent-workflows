@@ -4,7 +4,7 @@
 
 Modular workflows for coordinating AI development agents, independent reviewers and human decision-makers across software projects.
 
-## SOL-LOOP v2
+## SOL-LOOP v2.1
 
 SOL-LOOP connects ChatGPT, acting as **Sol**, with [First Mate](https://github.com/kunchenguid/firstmate), acting as the development manager.
 
@@ -18,7 +18,7 @@ It separates strategic thinking, implementation, independent review and operatio
 - **Development crew** — Task-specific implementation agents.
 - **Independent reviewers** — Additional evidence-based quality assurance when required.
 
-GitHub provides the durable coordination and evidence layer between agents.
+GitHub provides the durable coordination and evidence layer between agents. In explicitly adopted PR-centric projects, one compact project dashboard indexes authorized tasks and PRs; detailed handoffs and reviews stay on each PR, with task issues before PR creation and dedicated issues for non-PR operational work. One authorized Sol watcher per project selectively retrieves actionable changes. Existing routing and watcher settings remain intact until a separately approved cutover.
 
 ### Core principles
 
@@ -82,7 +82,7 @@ Developed and used in the context of PiFlow software projects, including Plantiz
 
 ## Backward compatibility
 
-SOL-LOOP v2 uses First Mate by default while preserving the original Luna workflow for explicitly selected or existing legacy lifecycles.
+SOL-LOOP v2.1 uses First Mate by default while preserving the original Luna workflow for explicitly selected or existing legacy lifecycles.
 
 - [Legacy Luna adapter](workflows/sol-pr-loop/adapters/LUNA.md)
 - [Original SOL-LOOP v1](workflows/sol-pr-loop/legacy/SOL_WORKFLOW_V1.md)
@@ -90,7 +90,7 @@ SOL-LOOP v2 uses First Mate by default while preserving the original Luna workfl
 
 ## Project status
 
-SOL-LOOP v2 is the current stable workflow.
+SOL-LOOP v2.1 is the current stable workflow.
 
 This repository provides reusable instructions and coordination protocols, not a standalone agent runtime.
 

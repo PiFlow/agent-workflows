@@ -22,7 +22,8 @@ Merge executor / separate authority requirements:
 Effective auto-merge posture and evidence: OFF | verified enforced landing hold (name exact review gates and owner grant); carry into actual manager brief, otherwise HOLD:
 Limits (attempts, time, cost, calls, seeds, model/harness if mandated):
 Stop / escalation / post-merge condition:
-Coordination issue:
+Coordination issue / adopted routing mode:
+Authoritative task issue / PR or operational issue (when assigned):
 ```
 
 Record concrete fields before execution. Use exact immutable authorization snapshot and verify actual spawn base under the explicit base-advance policy; an unassigned branch/PR is not a license to duplicate one. No scope or merge authorization inferred from a template. No secrets. Preserve existing valid authorizations rather than rewriting them for v2. For Luna use its legacy required machine block instead.
