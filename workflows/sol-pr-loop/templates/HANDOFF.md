@@ -8,7 +8,9 @@ Use concise links to authoritative evidence. Full review lives on PR; channel ge
 Task / authorization:
 PR / branch:
 Authorized base SHA:
+Actual spawn base SHA (manager evidence / not applicable):
 Actual PR base SHA:
+Base-advance policy compliance / intervening changes:
 Published HEAD SHA:
 Changes since last review:
 Implementation validation / CI (exact SHA and links):
@@ -20,7 +22,7 @@ Requested action:
 
 ## Separately dispatched reviewer
 ```text
-[FIRSTMATE-QA-PASS] or [FIRSTMATE-HANDOFF]
+[FIRSTMATE-QA-PASS] or [FIRSTMATE-QA-HOLD]
 Reviewer role/session / actual model and harness:
 Independence from implementation:
 Task / PR / exact reviewed published HEAD:
@@ -28,7 +30,7 @@ Verdict: PASS | CHANGES_REQUIRED | HOLD
 Findings / evidence / limitations:
 Remaining gates:
 ```
-Use the repository's established marker if different. Do not use PASS marker for a failing/HOLD review. The manager may archive/relay the review with explicit provenance, not claim it as its own independently performed review.
+Use the repository's established marker if different (including FIRSTMATE-PASS). QA-HOLD may carry blocking findings, but never claims acceptance. Do not use PASS marker for a failing/HOLD review. The manager may archive/relay the review with explicit provenance, not claim it as its own independently performed review.
 
 ## External Sol → manager
 ```text
@@ -43,4 +45,6 @@ Remaining gates:
 Requested action:
 ```
 
-On the PR, use [SOL-PASS] for PASS or [SOL-HANDOFF] for CHANGES_REQUIRED/HOLD, retaining existing project parser fields (including "Reviewed HEAD" or "Exact reviewed HEAD" where required). Include reviewer role (external ChatGPT Sol), actual model if known, verdict, full SHA, substantive rationale, residual cautions, remaining gates. No merge grant. Re-fetch HEAD immediately before posting. Never post a second verdict merely to mirror an identical channel summary; link the PR verdict instead.
+On a First Mate-managed PR, use [SOL-PASS] for PASS or [SOL-HANDOFF] for CHANGES_REQUIRED/HOLD, retaining existing project parser fields (including "Reviewed HEAD" or "Exact reviewed HEAD" where required). Include reviewer role (external ChatGPT Sol), actual model if known, verdict, full SHA, substantive rationale, residual cautions, remaining gates. No merge grant. Re-fetch HEAD immediately before posting. Never post a second verdict merely to mirror an identical channel summary; link the PR verdict instead.
+
+For Luna, use [SOL-PASS] for PASS, [SOL-HANDOFF] only for CHANGES_REQUIRED with authorized actionable corrections, and [SOL-HOLD] for missing evidence/authority (no dispatch marker or correction text). See the Luna adapter. For owner-managed PRs, use the applicable repository review protocol; explicit owner request at exact HEAD may substitute for a manager handoff only outside a manager lifecycle.

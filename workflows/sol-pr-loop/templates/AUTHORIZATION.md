@@ -5,7 +5,8 @@ Title / task ID:
 Status: AUTHORIZED <specific stage> | PROPOSED (not authorized)
 Founder decision: <direct link or accurately attributed explicit instruction>
 Repository / authoritative branch:
-Exact BASE_HEAD:
+Exact BASE_HEAD (authorization snapshot):
+Base-advance policy: FIXED (default) | explicitly approved bounded current tip of named branch; define allowed intervening changes, protected paths/contracts/dependencies, limits and stop conditions; record actual dispatch base:
 Development manager:
 Task kind: scout | ship | other bounded operation
 Objective and verified motivation / user value:
@@ -17,7 +18,8 @@ Validation / acceptance / evidence requirements:
 Success / partial / null / failure interpretation where relevant:
 Risk and governance classification:
 Required review layers / independence:
-Merge executor and separate authority requirements:
+Merge executor / separate authority requirements:
+Effective auto-merge posture and evidence: OFF | verified enforced landing hold (name exact review gates and owner grant); carry into actual manager brief, otherwise HOLD:
 Limits (attempts, time, cost, calls, seeds, model/harness if mandated):
 Stop / escalation / post-merge condition:
 Coordination issue:

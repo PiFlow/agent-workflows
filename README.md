@@ -5,7 +5,7 @@ Reusable, project-agnostic independent development governance and coordination.
 ## SOL-LOOP 2.0
 [Stable entry](workflows/sol-pr-loop/SOL_WORKFLOW.md) · [ChatGPT setup](workflows/sol-pr-loop/PROJECT_TRIGGER.md) · [Core](workflows/sol-pr-loop/CORE.md) · [Review](workflows/sol-pr-loop/REVIEW.md) · [Monitoring](workflows/sol-pr-loop/WATCHER.md) · [First Mate adapter](workflows/sol-pr-loop/adapters/FIRSTMATE.md) · [Validation](workflows/sol-pr-loop/VALIDATION.md)
 
-Sol is the independent architecture/review role; First Mate owns native execution. The founder owns scope and operational authority. Project-specific rules stay in target repositories. One designated coordination issue and one authorized watcher per active First Mate project; each task retains its own authorization and exact-HEAD review gates. GitHub comments alone do not wake local agents.
+Sol is the independent architecture/review role; First Mate owns native execution. The founder owns scope and operational authority. Project-specific rules stay in target repositories. One designated coordination issue and one authorized ChatGPT Sol watcher per active First Mate project; each task retains its own authorization and exact-HEAD review gates. Do not assume a GitHub comment reaches or wakes a local agent; verify configured polling/park-on-review behavior and actual receipt.
 
 Use `SOL-LOOP PiFlow/ausplant` or `SOL-LOOP RESUME PiFlow/afterbell-teacher-support`. Optional modes: REVIEW (PR number), STATUS, PLAN, AUDIT, SHIP. See stable entry for read-only boundaries and module loading.
 

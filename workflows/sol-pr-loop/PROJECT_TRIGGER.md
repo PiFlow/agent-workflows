@@ -7,3 +7,12 @@ When I write SOL-LOOP <owner/repo> or SOL-LOOP <MODE> <owner/repo> [#PR], load a
 ```
 
 Examples: SOL-LOOP PiFlow/ausplant; SOL-LOOP RESUME PiFlow/afterbell-teacher-support; SOL-LOOP REVIEW PiFlow/ausplant #159; SOL-LOOP STATUS PiFlow/ausplant; SOL-LOOP PLAN PiFlow/ausplant; SOL-LOOP AUDIT PiFlow/ausplant; SOL-LOOP SHIP PiFlow/ausplant.
+
+## Candidate trial (read-only)
+```text
+SOL-LOOP STATUS PiFlow/ausplant
+READ-ONLY TRIAL; workflow revision: <full published candidate commit SHA>
+Load https://raw.githubusercontent.com/PiFlow/agent-workflows/<full published candidate commit SHA>/workflows/sol-pr-loop/SOL_WORKFLOW.md and all required modules at that exact SHA.
+Do not write to GitHub, dispatch workers or modify automations.
+```
+Replace the SHA placeholder with the actual published revision. See [VALIDATION.md](VALIDATION.md) for recording results. This does not change the permanent Project instruction.
