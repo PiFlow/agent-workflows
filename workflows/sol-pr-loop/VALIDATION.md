@@ -18,7 +18,7 @@ Manual acceptance checklist for a prompt workflow, not an executable test suite.
 | Existing +yolo | HOLD before dispatch if effective merge gate absent or unknown. |
 | Managerless owner PR | Exact-HEAD owner review request substitutes for handoff only when no manager lifecycle exists. |
 | Legacy Luna HOLD | Standalone SOL-HOLD, no correction marker/round/worker; explicit watcher authorization takes precedence. |
-| CI red/absent and no exact permitted waiver | HOLD, no merge. |
+| Required CI red/absent and no exact permitted waiver | HOLD, no merge. Verified no configured or required CI is NOT APPLICABLE, not green. |
 | Source PASS but no deployment grant | No deploy/migrate/invite/activate. |
 | First Mate does not acknowledge GitHub comment | Report delivery/dispatch unverified; no assumed worker. |
 | Legacy Luna task | Load preserved v1 and unchanged Luna skill; no silent migration/parallel watchers. |

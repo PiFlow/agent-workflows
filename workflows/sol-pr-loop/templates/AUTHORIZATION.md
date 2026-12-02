@@ -25,4 +25,4 @@ Stop / escalation / post-merge condition:
 Coordination issue:
 ```
 
-Record concrete fields before execution. Use exact immutable base; an unassigned branch/PR is not a license to duplicate one. No scope or merge authorization inferred from a template. No secrets. Preserve existing valid authorizations rather than rewriting them for v2. For Luna use its legacy required machine block instead.
+Record concrete fields before execution. Use exact immutable authorization snapshot and verify actual spawn base under the explicit base-advance policy; an unassigned branch/PR is not a license to duplicate one. No scope or merge authorization inferred from a template. No secrets. Preserve existing valid authorizations rather than rewriting them for v2. For Luna use its legacy required machine block instead.
