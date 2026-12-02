@@ -42,7 +42,11 @@ Old route and authoritative historical links:
 New route and effective point:
 Tracked tasks/PRs, including held work and non-PR issues:
 Exact current published HEAD / latest authoritative verdict per active PR:
-Native First Mate delivery verification / manager acknowledgement:
+Verified First Mate intake path (installed revision; existing registered check or authorized distinct admitted login):
+Selected authoritative verdict surface (conversation comment default):
+Intake coverage: conversation / inline / formal reviews / edits / pagination / missed events; unsupported surfaces and fallback:
+Role marker / provenance (shared login alone insufficient) / PR-to-task mapping:
+Delivery verification / manager acknowledgement / park-relaunch behavior:
 Sol watcher compatibility / prompt and enable-state check:
 Dashboard maintainer / fallback:
 Pending/unacknowledged events reconciled:

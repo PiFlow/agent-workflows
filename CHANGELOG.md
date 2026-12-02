@@ -4,7 +4,7 @@
 - Recommended opt-in per-project dashboard routing: task issues before PR, authoritative handoff/QA/review on PR, dedicated non-PR operational issues.
 - Single project watcher, bounded incremental reconciliation, same-HEAD evidence detection, deduplication and pending-work preservation.
 - One dashboard maintainer, durable linked decisions, explicit acknowledged cutover/fallback; no automatic project or watcher migration.
-- Native First Mate routing verification and focused acceptance/pilot scenarios; preserve v2.0 and legacy v1 by immutable history.
+- Verified installed First Mate intake path (existing registered home check for shared-author comments; conversation-comment verdict default) and focused acceptance/pilot scenarios; preserve v2.0 and legacy v1 by immutable history.
 
 ## 2.0
 - Stable SOL-LOOP entry, model-independent Sol role and First Mate default adapter.
